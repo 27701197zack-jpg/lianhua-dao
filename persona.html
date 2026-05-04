@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人设形象 - 莲花岛情志疗愈</title>
+<style>
+  :root {
+    --bg: #FAF6F1;
+    --terracotta: #C4704F;
+    --sage: #7A9E7E;
+    --sand: #E8DDD0;
+    --card: #FFFDF9;
+    --text: #3D3226;
+    --muted: #8C7B6B;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "PingFang SC", "Noto Sans SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+  nav { background: var(--card); border-bottom: 1px solid var(--sand); padding: 12px 24px; display: flex; gap: 20px; align-items: center; position: sticky; top: 0; z-index: 100; flex-wrap: wrap; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 14px; padding: 6px 12px; border-radius: 20px; transition: all 0.2s; }
+  nav a:hover, nav a.active { background: var(--terracotta); color: #fff; }
+  .page { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  .back { display: inline-block; color: var(--muted); text-decoration: none; font-size: 14px; margin-bottom: 24px; transition: color 0.2s; }
+  .back:hover { color: var(--terracotta); }
+  h1 { font-size: 26px; color: var(--terracotta); margin-bottom: 8px; }
+  .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 40px; }
+  .section { margin-bottom: 40px; opacity: 0; transform: translateY(16px); transition: all 0.5s ease; }
+  .section.visible { opacity: 1; transform: translateY(0); }
+  .section h2 { font-size: 18px; color: var(--sage); margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid var(--sand); }
+  .quote { background: var(--card); border-left: 4px solid var(--terracotta); padding: 16px 20px; border-radius: 0 12px 12px 0; margin: 16px 0; font-size: 14px; line-height: 1.8; }
+  .quote em { color: var(--terracotta); font-style: normal; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; margin-top: 12px; }
+  th, td { padding: 12px 18px; font-size: 14px; text-align: left; }
+  th { background: var(--sand); color: var(--text); width: 90px; vertical-align: top; }
+  td { border-top: 1px solid var(--sand); }
+  .compare-table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; margin-top: 12px; }
+  .compare-table th { background: var(--sand); padding: 12px 16px; font-size: 14px; text-align: center; }
+  .compare-table td { padding: 12px 16px; font-size: 13px; border-top: 1px solid var(--sand); vertical-align: top; }
+  .compare-table tr:first-child td { text-align: center; font-weight: 600; }
+  .compare-table tr:first-child td:first-child { color: var(--muted); font-weight: 400; }
+  .tag { display: inline-block; background: var(--sage); color: #fff; font-size: 12px; padding: 2px 10px; border-radius: 10px; margin: 4px 4px 4px 0; }
+  .principle { background: var(--card); border: 1px solid var(--sand); border-radius: 12px; padding: 16px 20px; margin-top: 12px; font-size: 14px; line-height: 1.8; }
+  .principle strong { color: var(--terracotta); }
+  footer { text-align: center; padding: 32px 24px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--sand); }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong style="color:var(--terracotta);font-size:15px">莲花岛</strong>
+  <a href="index.html">首页</a>
+  <a href="positioning.html">定位</a>
+  <a href="persona.html" class="active">人设</a>
+  <a href="content.html">内容</a>
+  <a href="products.html">产品</a>
+</nav>
+
+<div class="page">
+  <a href="index.html" class="back">← 返回首页</a>
+  <h1>🧑‍🌾 人设形象详情</h1>
+  <p class="subtitle">岛主人设 + 形象设计（服装 / 化妆 / 道具）</p>
+
+  <div class="section" id="s1">
+    <h2>核心人设</h2>
+    <table>
+      <tr><th>身份</th><td>不是老师，不是大师，是<strong>"选择慢下来、重新学会听身体说话的人"</strong></td></tr>
+      <tr><th>核心特质</th><td><span class="tag">真实 > 完美</span><span class="tag" style="background:var(--terracotta)">共情 > 教育</span><span class="tag">陪伴 > 拯救</span></td></tr>
+      <tr><th>真实之处</th><td>也会焦虑，也会失眠，也会状态不好——但愿意把这些也摊开讲</td></tr>
+      <tr><th>与用户关系</th><td>陪你看路，不是带你跑</td></tr>
+    </table>
+    <div class="quote">
+      <em>人设一句话：</em><br><br>
+      "一个选择慢下来、重新学会听身体说话的人——不是大师，也在学，也在用自己的方式找路。"
+    </div>
+  </div>
+
+  <div class="section" id="s2">
+    <h2>人设对比：那种"老师" vs 我</h2>
+    <table class="compare-table">
+      <tr><td></td><td style="color:var(--muted)">那种"老师"</td><td style="color:var(--terracotta)">我</td></tr>
+      <tr><td>说话方式</td><td>"你应该这样做"</td><td>"我试过，感觉还可以，你要不要也试试？"</td></tr>
+      <tr><td>知识来源</td><td>"科学证明……"</td><td>"我也不知道算不算科学，但我身体是真的有感觉。"</td></tr>
+      <tr><td>效果承诺</td><td>"成功率90%"</td><td>"不一定适合所有人，但对我有用。"</td></tr>
+      <tr><td>自我呈现</td><td>完美、从容</td><td>也会失眠，也会烦躁，也在学</td></tr>
+    </table>
+  </div>
+
+  <div class="section" id="s3">
+    <h2>服装设计</h2>
+    <table>
+      <tr><th>日常口播</th><td>宽松亚麻衬衫 / 棉麻长裙，不修身，颜色：竹青 / 灰蓝 / 赭石 / 米白</td></tr>
+      <tr><th>海边晨课</th><td>简单白T + 棉麻短裤 / 长裤，赤脚或草编拖鞋</td></tr>
+      <tr><th>小院茶台</th><td>宽松禅意棉麻，袖子可卷起来干活，颜色偏大地色系</td></tr>
+      <tr><th>古道行走</th><td>轻便棉麻长裤 + 薄外套 / 披肩，可随时席地而坐</td></tr>
+      <tr><th>日落礁石</th><td>同色系围巾或披肩，随风可以飘起来</td></tr>
+    </table>
+    <div class="principle">
+      <strong>服装原则：</strong><br>
+      · 不穿"网红感"衣服（不修身、不显身材）<br>
+      · 不穿"中医馆"衣服（不要唐装、汉服、刻意古风）<br>
+      · 优先二手店 / 天然材质 / 大地色系<br>
+      · <strong>"看起来像会在岛上住很久的人"，而不是"来拍照的游客"</strong>
+    </div>
+  </div>
+
+  <div class="section" id="s4">
+    <h2>化妆设计</h2>
+    <table>
+      <tr><th>底妆</th><td>极淡 / 不遮瑕——让皮肤看起来像"在户外待过"</td></tr>
+      <tr><th>眉毛</th><td>自然眉形，不画太精致</td></tr>
+      <tr><th>眼妆</th><td>几乎不画，或只画内眼线——眼神 > 眼妆</td></tr>
+      <tr><th>唇色</th><td>自己的唇色，或淡淡润唇膏——不刻意美化</td></tr>
+      <tr><th>整体感觉</th><td>"这个人昨晚睡得不太够，但还是好看"的那种好看</td></tr>
+    </table>
+    <div class="principle">
+      <strong>化妆原则：</strong><br>
+      · <strong>不精致，但有气质</strong><br>
+      · 不修图感的自然状态<br>
+      · 让人想"她素颜也挺好看的"，不是"她的妆好好看"
+    </div>
+  </div>
+
+  <div class="section" id="s5">
+    <h2>道具设计</h2>
+    <table>
+      <tr><th>口播背景</th><td>木桌 / 茶台 / 窗外海景 / 手写笔记本 + 笔</td></tr>
+      <tr><th>茶疗视频</th><td>粗陶茶具 / 手写配方卡 / 干花 / 香薰（非必需）</td></tr>
+      <tr><th>穴位视频</th><td>手部特写 + 手绘图示（手绘风格卡片）</td></tr>
+      <tr><th>生活志</th><td>草编包 / 竹篮 / 布袋 / 旧笔记本</td></tr>
+      <tr><th>古道行走</th><td>无特别道具——只带水杯和一颗愿意走的心</td></tr>
+    </table>
+    <div class="principle">
+      <strong>道具原则：</strong><br>
+      · 不买"网红道具"（不出现 ins 风摆件、北欧风家具）<br>
+      · 优先：二手市集买的 / 家人留下的 / 实用的 / 有故事的<br>
+      · <strong>"看起来像在岛上生活了很久的人的家"，不是"民宿样板间"</strong>
+    </div>
+  </div>
+</div>
+
+<footer>莲花岛情志疗愈 · 账号定位方案 v5</footer>
+
+<script>
+  ['s1','s2','s3','s4','s5'].forEach((id,i) => {
+    setTimeout(() => document.getElementById(id).classList.add('visible'), 150 + i * 150);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>定位详情 - 莲花岛情志疗愈</title>
+<style>
+  :root {
+    --bg: #FAF6F1;
+    --terracotta: #C4704F;
+    --sage: #7A9E7E;
+    --sand: #E8DDD0;
+    --card: #FFFDF9;
+    --text: #3D3226;
+    --muted: #8C7B6B;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "PingFang SC", "Noto Sans SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+  nav { background: var(--card); border-bottom: 1px solid var(--sand); padding: 12px 24px; display: flex; gap: 20px; align-items: center; position: sticky; top: 0; z-index: 100; flex-wrap: wrap; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 14px; padding: 6px 12px; border-radius: 20px; transition: all 0.2s; }
+  nav a:hover, nav a.active { background: var(--terracotta); color: #fff; }
+  .page { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  .back { display: inline-block; color: var(--muted); text-decoration: none; font-size: 14px; margin-bottom: 24px; transition: color 0.2s; }
+  .back:hover { color: var(--terracotta); }
+  h1 { font-size: 26px; color: var(--terracotta); margin-bottom: 8px; }
+  .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 40px; }
+  .section { margin-bottom: 40px; opacity: 0; transform: translateY(16px); transition: all 0.5s ease; }
+  .section.visible { opacity: 1; transform: translateY(0); }
+  .section h2 { font-size: 18px; color: var(--sage); margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid var(--sand); }
+  .value-table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; }
+  .value-table th, .value-table td { padding: 14px 18px; text-align: left; font-size: 14px; }
+  .value-table th { background: var(--sand); color: var(--text); font-weight: 600; width: 80px; }
+  .value-table td { border-top: 1px solid var(--sand); }
+  .quote { background: var(--card); border-left: 4px solid var(--terracotta); padding: 16px 20px; border-radius: 0 12px 12px 0; margin: 16px 0; font-size: 14px; color: var(--text); line-height: 1.8; }
+  .quote em { color: var(--terracotta); font-style: normal; }
+  .user-table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; margin-top: 12px; }
+  .user-table th, .user-table td { padding: 12px 18px; font-size: 14px; text-align: left; }
+  .user-table th { background: var(--sand); color: var(--text); width: 100px; vertical-align: top; }
+  .user-table td { border-top: 1px solid var(--sand); }
+  .tag { display: inline-block; background: var(--sage); color: #fff; font-size: 12px; padding: 2px 10px; border-radius: 10px; margin-top: 8px; }
+  footer { text-align: center; padding: 32px 24px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--sand); }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong style="color:var(--terracotta);font-size:15px">莲花岛</strong>
+  <a href="index.html">首页</a>
+  <a href="positioning.html" class="active">定位</a>
+  <a href="persona.html">人设</a>
+  <a href="content.html">内容</a>
+  <a href="products.html">产品</a>
+</nav>
+
+<div class="page">
+  <a href="index.html" class="back">← 返回首页</a>
+  <h1>🧭 账号定位详情</h1>
+  <p class="subtitle">核心价值主张 + 目标用户画像</p>
+
+  <div class="section" id="s1">
+    <h2>① 价值主张</h2>
+    <table class="value-table">
+      <tr><th>表层</th><td>身体感觉、情绪出口、一种"慢下来"的可能</td></tr>
+      <tr><th>深层</th><td>一种被理解的感觉——"你说的这个感觉，我也有"</td></tr>
+      <tr><th>终极</th><td>证明另一种活法是真实存在的</td></tr>
+    </table>
+    <div class="quote">
+      <em>核心价值语言：</em><br><br>
+      "你的身体知道答案。我们只是帮你听懂它。"<br><br>
+      "我们不保证每个人都适合。我们只保证——你是被认真对待的。"
+    </div>
+  </div>
+
+  <div class="section" id="s2">
+    <h2>② 目标用户画像</h2>
+    <table class="user-table">
+      <tr><th>典型人群</th><td>25–40岁都市人，高压行业，长期失眠、焦虑、身体感觉被忽略</td></tr>
+      <tr><th>心理状态</th><td>"我没病，但也不舒服。去医院查不出来，但我知道哪里不对。"</td></tr>
+      <tr><th>核心痛点</th><td>身体和情绪长期被压下去，不知道怎么"说出来"</td></tr>
+      <tr><th>触发动机</th><td>刷到"你有没有过……"的瞬间——被说中了</td></tr>
+      <tr><th>购买心理</th><td>不是买产品，是买"被理解的感觉"</td></tr>
+    </table>
+    <div class="quote">
+      <em>用户内心独白：</em><br><br>
+      "我不需要被教育。我需要被说中。我不需要完美偶像。我需要一个真实的人。"
+    </div>
+  </div>
+
+  <div class="section" id="s3">
+    <h2>③ 差异化定位</h2>
+    <div class="quote">
+      <em>一句话定位：</em><br><br>
+      <strong>"给来不及崩溃的人，一个慢下来的理由。"</strong><br><br>
+      不是教你怎么活。是证明另一种活法，是真实存在的。
+    </div>
+    <div style="margin-top:16px">
+      <span class="tag">共情 > 教育</span>
+      <span class="tag" style="background:var(--terracotta)">感觉 > 知识</span>
+      <span class="tag">陪伴 > 拯救</span>
+    </div>
+  </div>
+</div>
+
+<footer>莲花岛情志疗愈 · 账号定位方案 v5</footer>
+
+<script>
+  ['s1','s2','s3'].forEach((id,i) => {
+    setTimeout(() => document.getElementById(id).classList.add('visible'), 150 + i * 180);
+  });
+</script>
+</body>
+</html>

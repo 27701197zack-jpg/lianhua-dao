@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>产品体系 - 莲花岛情志疗愈</title>
+<style>
+  :root {
+    --bg: #FAF6F1;
+    --terracotta: #C4704F;
+    --sage: #7A9E7E;
+    --sand: #E8DDD0;
+    --card: #FFFDF9;
+    --text: #3D3226;
+    --muted: #8C7B6B;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "PingFang SC", "Noto Sans SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+  nav { background: var(--card); border-bottom: 1px solid var(--sand); padding: 12px 24px; display: flex; gap: 20px; align-items: center; position: sticky; top: 0; z-index: 100; flex-wrap: wrap; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 14px; padding: 6px 12px; border-radius: 20px; transition: all 0.2s; }
+  nav a:hover, nav a.active { background: var(--terracotta); color: #fff; }
+  .page { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  .back { display: inline-block; color: var(--muted); text-decoration: none; font-size: 14px; margin-bottom: 24px; transition: color 0.2s; }
+  .back:hover { color: var(--terracotta); }
+  h1 { font-size: 26px; color: var(--terracotta); margin-bottom: 8px; }
+  .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 40px; }
+  .section { margin-bottom: 40px; opacity: 0; transform: translateY(16px); transition: all 0.5s ease; }
+  .section.visible { opacity: 1; transform: translateY(0); }
+  .section h2 { font-size: 18px; color: var(--sage); margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid var(--sand); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; margin-top: 12px; }
+  th, td { padding: 12px 18px; font-size: 14px; text-align: left; }
+  th { background: var(--sand); color: var(--text); vertical-align: top; }
+  td { border-top: 1px solid var(--sand); }
+  .pyramid-table td:nth-child(1) { font-weight: 600; white-space: nowrap; }
+  .pyramid-table td:nth-child(3) { color: var(--terracotta); font-size: 13px; line-height: 1.6; }
+  .product-card { background: var(--card); border: 1px solid var(--sand); border-radius: 12px; padding: 20px; margin-bottom: 12px; transition: all 0.2s; }
+  .product-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.06); }
+  .product-name { font-size: 15px; font-weight: 600; color: var(--terracotta); margin-bottom: 4px; }
+  .product-price { font-size: 13px; color: var(--sage); margin-bottom: 8px; }
+  .product-desc { font-size: 13px; color: var(--muted); line-height: 1.7; }
+  .product-honest { background: #fdf8f4; border-left: 3px solid var(--terracotta); padding: 8px 12px; border-radius: 0 8px 8px 0; margin-top: 8px; font-size: 12px; color: var(--terracotta); line-height: 1.6; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 8px; margin-bottom: 8px; }
+  .tag-entry { background: #e8f2e8; color: #5a7a5e; }
+  .tag-learn { background: #f2e8e0; color: #8a5a3a; }
+  .tag-service { background: #e8e8f2; color: #5a5a8a; }
+  .tag-healing { background: #f2e0d8; color: #8a5a3a; }
+  .quote { background: var(--card); border-left: 4px solid var(--terracotta); padding: 16px 20px; border-radius: 0 12px 12px 0; margin: 16px 0; font-size: 14px; line-height: 1.8; }
+  .quote em { color: var(--terracotta); font-style: normal; font-weight: 600; }
+  .strategy-box { background: var(--card); border: 1px solid var(--sand); border-radius: 12px; padding: 20px; margin-top: 12px; }
+  .strategy-box h3 { font-size: 15px; color: var(--terracotta); margin-bottom: 12px; }
+  .strategy-box p { font-size: 13px; color: var(--muted); line-height: 1.8; margin-bottom: 8px; }
+  footer { text-align: center; padding: 32px 24px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--sand); }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong style="color:var(--terracotta);font-size:15px">莲花岛</strong>
+  <a href="index.html">首页</a>
+  <a href="positioning.html">定位</a>
+  <a href="persona.html">人设</a>
+  <a href="content.html">内容</a>
+  <a href="products.html" class="active">产品</a>
+</nav>
+
+<div class="page">
+  <a href="index.html" class="back">← 返回首页</a>
+  <h1>🪻 产品体系详情</h1>
+  <p class="subtitle">产品金字塔 + 具体描述 + "不保证有用"策略</p>
+
+  <div class="section" id="s1">
+    <h2>产品金字塔（用原始欲望语言描述）</h2>
+    <table class="pyramid-table">
+      <tr><th>层级</th><th>产品</th><th>你在购买的，其实是一种……</th></tr>
+      <tr><td>流量入口</td><td>免费内容</td><td>被理解的感觉（已经免费给了）</td></tr>
+      <tr><td>入门体验<br>¥50–200</td><td>茶包 / 测评工具 / 音频包</td><td>"我也想感觉好一点。"</td></tr>
+      <tr><td>系统学习<br>¥300–1000</td><td>线上课 / 节气专栏 / 工具书</td><td>"我想……不那么累地活着。"</td></tr>
+      <tr><td>深度服务<br>¥3000–8000</td><td>1对1陪伴 / 季度服务</td><td>"我需要有人听我说那些没说出口的话。"</td></tr>
+      <tr><td>疗愈产品<br>¥1万+</td><td>度假体验 / 节气immersion</td><td>"我想活进那种感觉里。"</td></tr>
+    </table>
+  </div>
+
+  <div class="section" id="s2">
+    <h2>入门产品（¥50–200）</h2>
+    <div class="product-card">
+      <span class="tag tag-entry">入门体验</span>
+      <div class="product-name">「岛上茶方」体验包</div>
+      <div class="product-price">¥99 · 5包茶，对应5种情绪</div>
+      <div class="product-desc">不是买茶，是"买5次被理解的机会"。</div>
+      <div class="product-honest">不保证有用，但保证……你喝的时候，会想起我说的话。</div>
+    </div>
+    <div class="product-card">
+      <span class="tag tag-entry">入门体验</span>
+      <div class="product-name">「节律生活」测评</div>
+      <div class="product-price">¥49</div>
+      <div class="product-desc">不是买报告，是"终于有人帮我把感觉说清楚了"。</div>
+    </div>
+    <div class="product-card">
+      <span class="tag tag-entry">入门体验</span>
+      <div class="product-name">「晨起陪伴」音频包</div>
+      <div class="product-price">¥29</div>
+      <div class="product-desc">不是买音频，是"我也想有个不那么痛苦的早上"。</div>
+    </div>
+  </div>
+
+  <div class="section" id="s3">
+    <h2>学习产品（¥300–1000）</h2>
+    <div class="product-card">
+      <span class="tag tag-learn">系统学习</span>
+      <div class="product-name">《莲花岛生活法》线上课</div>
+      <div class="product-price">¥699 · 12节课</div>
+      <div class="product-desc">不是学知识，是"我想试试……不那么累地活着"。</div>
+      <div class="product-honest">不保证你学完就"好起来"，但保证……你会多一种看待自己的方式。</div>
+    </div>
+    <div class="product-card">
+      <span class="tag tag-learn">系统学习</span>
+      <div class="product-name">「24节气生活指南」专栏</div>
+      <div class="product-price">¥365/年</div>
+      <div class="product-desc">不是买文章，是"有一个人，陪你走过一整年"。</div>
+    </div>
+    <div class="product-card">
+      <span class="tag tag-learn">系统学习</span>
+      <div class="product-name">「身体词典」工具书</div>
+      <div class="product-price">¥68–88</div>
+      <div class="product-desc">不是买书，是"买一本可以随时翻的'我的身体在说什么'"。</div>
+    </div>
+  </div>
+
+  <div class="section" id="s4">
+    <h2>服务产品（¥3000–8000）</h2>
+    <div class="product-card">
+      <span class="tag tag-service">深度服务</span>
+      <div class="product-name">「深度陪伴」1对1</div>
+      <div class="product-price">¥5000/疗程</div>
+      <div class="product-desc">不是咨询，是"有一个人，认真听你说那些没说出口的话"。</div>
+    </div>
+    <div class="product-card">
+      <span class="tag tag-service">深度服务</span>
+      <div class="product-name">「转型陪伴」季度服务</div>
+      <div class="product-price">¥8000/季度</div>
+      <div class="product-desc">不是服务，是"有一个人，陪你走过最难的那个季度"。</div>
+    </div>
+  </div>
+
+  <div class="section" id="s5">
+    <h2>疗愈产品（¥1万+）</h2>
+    <div class="product-card">
+      <span class="tag tag-healing">疗愈体验</span>
+      <div class="product-name">「莲花岛周末」retreat</div>
+      <div class="product-price">¥6800 · 3天2晚</div>
+      <div class="product-desc">不是旅游，是"给自己一个彻底停下来的理由"。</div>
+      <div class="product-honest">岛上条件有限，不是豪华度假村。但如果你准备好面对自己——欢迎。</div>
+    </div>
+    <div class="product-card">
+      <span class="tag tag-healing">疗愈体验</span>
+      <div class="product-name">「节气immersion」7天</div>
+      <div class="product-price">¥15800</div>
+      <div class="product-desc">不是度假，是"活进另一种时间感里"。</div>
+    </div>
+  </div>
+
+  <div class="section" id="s6">
+    <h2>"出奇"策略——不保证有用</h2>
+    <div class="quote">
+      <em>反向销售话术：</em><br><br>
+      "如果你期待一个'保证有用'的东西，那你可能找错人了。<br>
+      我不保证什么。<br>
+      我只能说：这些东西，对我有用。对一些人也有用。<br>
+      但是不是对你有用——只有你试了才知道。"
+    </div>
+    <div class="strategy-box">
+      <h3>为什么"不保证"反而更有效？</h3>
+      <p>· <strong>降低期待</strong> → 反而更容易被满足</p>
+      <p>· <strong>承认局限</strong> → 反而更可信</p>
+      <p>· <strong>把决策权还给用户</strong> → 反而更愿意试</p>
+      <p>· <strong>用脆弱换信任</strong> → 别人不敢说的，我们说</p>
+    </div>
+  </div>
+</div>
+
+<footer>莲花岛情志疗愈 · 账号定位方案 v5</footer>
+
+<script>
+  ['s1','s2','s3','s4','s5','s6'].forEach((id,i) => {
+    setTimeout(() => document.getElementById(id).classList.add('visible'), 150 + i * 130);
+  });
+</script>
+</body>
+</html>

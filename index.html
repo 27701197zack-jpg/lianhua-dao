@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>莲花岛情志疗愈 - 首页</title>
+<style>
+  :root {
+    --bg: #FAF6F1;
+    --terracotta: #C4704F;
+    --sage: #7A9E7E;
+    --sand: #E8DDD0;
+    --card: #FFFDF9;
+    --text: #3D3226;
+    --muted: #8C7B6B;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Noto Sans SC", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  nav {
+    background: var(--card);
+    border-bottom: 1px solid var(--sand);
+    padding: 12px 24px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    transition: all 0.2s;
+  }
+  nav a:hover, nav a.active {
+    background: var(--terracotta);
+    color: #fff;
+  }
+  .hero {
+    max-width: 720px;
+    margin: 60px auto 40px;
+    padding: 0 24px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease;
+  }
+  .hero.visible { opacity: 1; transform: translateY(0); }
+  .hero-icon { font-size: 64px; margin-bottom: 16px; }
+  .hero h1 { font-size: 28px; color: var(--terracotta); margin-bottom: 12px; }
+  .hero p { color: var(--muted); font-size: 15px; max-width: 480px; margin: 0 auto 32px; }
+  .grid {
+    max-width: 800px;
+    margin: 0 auto 80px;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--sand);
+    border-radius: 16px;
+    padding: 28px 24px;
+    text-decoration: none;
+    color: var(--text);
+    transition: all 0.25s;
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  .card.visible { opacity: 1; transform: translateY(0); }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+  .card-icon { font-size: 36px; margin-bottom: 12px; }
+  .card h2 { font-size: 17px; color: var(--terracotta); margin-bottom: 8px; }
+  .card p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+  .card-tag {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--sage);
+    border: 1px solid var(--sage);
+    border-radius: 12px;
+    padding: 2px 10px;
+  }
+  footer {
+    text-align: center;
+    padding: 32px 24px;
+    color: var(--muted);
+    font-size: 13px;
+    border-top: 1px solid var(--sand);
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong style="color:var(--terracotta);font-size:15px">莲花岛</strong>
+  <a href="index.html" class="active">首页</a>
+  <a href="positioning.html">定位</a>
+  <a href="persona.html">人设</a>
+  <a href="content.html">内容</a>
+  <a href="products.html">产品</a>
+</nav>
+
+<div class="hero" id="hero">
+  <div class="hero-icon">🪷</div>
+  <h1>莲花岛情志疗愈</h1>
+  <p>一个选择慢下来、重新学会听身体说话的地方。<br>不是大师，也在学，也在找路。</p>
+</div>
+
+<div class="grid">
+  <a href="positioning.html" class="card" id="card1">
+    <div class="card-icon">🧭</div>
+    <h2>账号定位</h2>
+    <p>核心价值、目标人群、情感切入点、差异化定位</p>
+    <span class="card-tag">五个维度</span>
+  </a>
+  <a href="persona.html" class="card" id="card2">
+    <div class="card-icon">🧑‍🌾</div>
+    <h2>人设形象</h2>
+    <p>岛主人设、真实感表达、语言风格、边界感</p>
+    <span class="card-tag">不完美但可信</span>
+  </a>
+  <a href="content.html" class="card" id="card3">
+    <div class="card-icon">🎬</div>
+    <h2>内容策略</h2>
+    <p>选题方向、脚本结构、发布节奏、共情式创作</p>
+    <span class="card-tag">欲望与情绪</span>
+  </a>
+  <a href="products.html" class="card" id="card4">
+    <div class="card-icon">🪻</div>
+    <h2>产品体系</h2>
+    <p>引流品、信任品、利润品、交付方式、定价逻辑</p>
+    <span class="card-tag">先用后买</span>
+  </a>
+</div>
+
+<footer>莲花岛情志疗愈 · 账号定位方案</footer>
+
+<script>
+  setTimeout(() => document.getElementById('hero').classList.add('visible'), 100);
+  [1,2,3,4].forEach(i => {
+    setTimeout(() => document.getElementById('card'+i).classList.add('visible'), 200 + i * 120);
+  });
+</script>
+</body>
+</html>

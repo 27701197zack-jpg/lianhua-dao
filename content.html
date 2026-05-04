@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>内容策略 - 莲花岛情志疗愈</title>
+<style>
+  :root {
+    --bg: #FAF6F1;
+    --terracotta: #C4704F;
+    --sage: #7A9E7E;
+    --sand: #E8DDD0;
+    --card: #FFFDF9;
+    --text: #3D3226;
+    --muted: #8C7B6B;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "PingFang SC", "Noto Sans SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+  nav { background: var(--card); border-bottom: 1px solid var(--sand); padding: 12px 24px; display: flex; gap: 20px; align-items: center; position: sticky; top: 0; z-index: 100; flex-wrap: wrap; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 14px; padding: 6px 12px; border-radius: 20px; transition: all 0.2s; }
+  nav a:hover, nav a.active { background: var(--terracotta); color: #fff; }
+  .page { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  .back { display: inline-block; color: var(--muted); text-decoration: none; font-size: 14px; margin-bottom: 24px; transition: color 0.2s; }
+  .back:hover { color: var(--terracotta); }
+  h1 { font-size: 26px; color: var(--terracotta); margin-bottom: 8px; }
+  .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 40px; }
+  .section { margin-bottom: 40px; opacity: 0; transform: translateY(16px); transition: all 0.5s ease; }
+  .section.visible { opacity: 1; transform: translateY(0); }
+  .section h2 { font-size: 18px; color: var(--sage); margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid var(--sand); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; margin-top: 12px; }
+  th, td { padding: 12px 18px; font-size: 14px; text-align: left; }
+  th { background: var(--sand); color: var(--text); width: 90px; vertical-align: top; }
+  td { border-top: 1px solid var(--sand); }
+  .content-table td:first-child { font-weight: 600; color: var(--terracotta); white-space: nowrap; width: 120px; }
+  .quote { background: var(--card); border-left: 4px solid var(--terracotta); padding: 16px 20px; border-radius: 0 12px 12px 0; margin: 16px 0; font-size: 14px; line-height: 1.8; }
+  .quote em { color: var(--terracotta); font-style: normal; font-weight: 600; }
+  .dont-list { background: var(--card); border: 1px solid #e8d0d0; border-radius: 12px; padding: 16px 20px; margin-top: 12px; }
+  .dont-list div { font-size: 14px; padding: 4px 0; }
+  .dont-list .no { color: #c4704f; margin-right: 8px; }
+  .dont-list .yes { color: var(--sage); margin-right: 8px; }
+  .tag { display: inline-block; background: var(--sage); color: #fff; font-size: 12px; padding: 2px 10px; border-radius: 10px; margin: 4px 4px 4px 0; }
+  .ratio-bar { display: flex; border-radius: 8px; overflow: hidden; margin: 16px 0; height: 36px; }
+  .ratio-bar div { display: flex; align-items: center; justify-content: center; font-size: 12px; color: #fff; font-weight: 600; }
+  footer { text-align: center; padding: 32px 24px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--sand); }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong style="color:var(--terracotta);font-size:15px">莲花岛</strong>
+  <a href="index.html">首页</a>
+  <a href="positioning.html">定位</a>
+  <a href="persona.html">人设</a>
+  <a href="content.html" class="active">内容</a>
+  <a href="products.html">产品</a>
+</nav>
+
+<div class="page">
+  <a href="index.html" class="back">← 返回首页</a>
+  <h1>🎬 内容策略详情</h1>
+  <p class="subtitle">内容配比 + 创作原则 + 风格红线</p>
+
+  <div class="section" id="s1">
+    <h2>内容配比模型（40 + 30 + 20 + 10）</h2>
+    <div class="ratio-bar">
+      <div style="background:#C4704F;flex:4;">A类 口播疗愈 40%</div>
+      <div style="background:#7A9E7E;flex:3;">B类 生活方式 30%</div>
+      <div style="background:#D4A574;flex:2;">C类 疗愈工具 20%</div>
+      <div style="background:#B8B8B8;flex:1;">D类 成交转化 10%</div>
+    </div>
+    <table class="content-table">
+      <tr><td>A类 口播疗愈</td><td>共情开场："你有没有过……"→ 说出身体感觉 → 不给答案，给陪伴</td></tr>
+      <tr><td>B类 生活方式</td><td>欲望激活：岛上的晨光 / 茶 / 风声 → 让观众想"我也想这样活"</td></tr>
+      <tr><td>C类 疗愈工具</td><td>可带走：一个穴位 / 一杯茶方 / 一句古话大白话 → 有用但不复杂</td></tr>
+      <tr><td>D类 成交转化</td><td>不强买：诚实说"不保证适合所有人"→ 我在，你想来就来</td></tr>
+    </table>
+  </div>
+
+  <div class="section" id="s2">
+    <h2>共情式创作原则</h2>
+    <div class="quote">
+      <em>核心心法：</em><br><br>
+      内容创作的根本目的并非"教育"，而是要激发并承载听众的<strong>欲望</strong>与<strong>情绪</strong>，实现<strong>共情</strong>。<br><br>
+      永远用"你有没有过……"开头。<br>
+      永远先说感觉，再说方法。<br>
+      永远先说大白话，再说古人的话。
+    </div>
+    <div style="margin-top:12px">
+      <span class="tag">欲望语言</span>
+      <span class="tag" style="background:var(--terracotta)">感觉优先</span>
+      <span class="tag">大白话翻译</span>
+    </div>
+  </div>
+
+  <div class="section" id="s3">
+    <h2>《黄帝内经》引用原则</h2>
+    <div class="quote">
+      <em>每引用一句，必须跟大白话翻译，成对出现：</em><br><br>
+      古人说过一句话：<strong>"上医治未病。"</strong><br>
+      翻译成大白话就是：<strong>真正厉害的，不是在病了之后去治，是在你还觉得"只是有点累"的时候，就听见身体在说话。</strong>
+    </div>
+    <p style="font-size:13px;color:var(--muted);margin-top:12px;">引用是为了共情，不是为了展示知识。《黄帝内经》不是证据，是"古人也这样感觉过"的确认。</p>
+  </div>
+
+  <div class="section" id="s4">
+    <h2>风格红线</h2>
+    <div class="dont-list">
+      <div><span class="no">❌</span> "你应该……"</div>
+      <div><span class="no">❌</span> "根据《黄帝内经》记载……"</div>
+      <div><span class="no">❌</span> 完美无瑕的田园牧歌</div>
+      <div><span class="no">❌</span> 精致到失真的滤镜画面</div>
+      <br>
+      <div><span class="yes">✅</span> "你有没有过……"</div>
+      <div><span class="yes">✅</span> "古人说过一句话……翻译成大白话就是……"</div>
+      <div><span class="yes">✅</span> 今天状态不好也拍给你看</div>
+      <div><span class="yes">✅</span> 眼神和手，比脸更重要</div>
+    </div>
+  </div>
+
+  <div class="section" id="s5">
+    <h2>视觉与声音调性</h2>
+    <table>
+      <tr><th>色彩</th><td>竹青、黛蓝、赭石、米白——像大自然本身的颜色，不高饱和</td></tr>
+      <tr><th>光线</th><td>自然光，日出后两小时 / 日落前两小时——连空气都是温柔的</td></tr>
+      <tr><th>景别</th><td>多拍手（倒茶、按穴位、写字）、多拍背影、多拍环境；人脸不是最重要的</td></tr>
+      <tr><th>声音</th><td>环境音 > 人声——海浪声、风声、倒茶声、脚步声、鸟叫</td></tr>
+      <tr><th>不完美</th><td>可以拍"今天状态不好"——真实比精致更有力量</td></tr>
+    </table>
+  </div>
+</div>
+
+<footer>莲花岛情志疗愈 · 账号定位方案 v5</footer>
+
+<script>
+  ['s1','s2','s3','s4','s5'].forEach((id,i) => {
+    setTimeout(() => document.getElementById(id).classList.add('visible'), 150 + i * 150);
+  });
+</script>
+</body>
+</html>
